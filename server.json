@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.vykadiamonds/vyka-diamonds",
+  "description": "Search VYKA's certified natural and lab-grown diamonds and get GIA or IGI report-check links.",
+  "title": "VYKA Diamonds",
+  "version": "1.0.0",
+  "websiteUrl": "https://vykadiamonds.com",
+  "icons": [
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0785/5289/1415/files/VYKA_LOGO_MAROON.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "1024x1024"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://vyka-diamonds-mcp.saimmehmudkhan.workers.dev/mcp"
+    }
+  ]
+}
